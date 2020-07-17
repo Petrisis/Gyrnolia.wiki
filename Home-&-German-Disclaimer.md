@@ -1,0 +1,2 @@
+In its very basic and first state, the documentation provided by this wiki will be in german. it's main purpose until first release is to sort ideas and qualify changes. my apologies.
+i aim to give a good and detailed explanation of gyrnolia in english standard on first big release!
